@@ -165,24 +165,24 @@ provider "registry.terraform.io/tailscale/tailscale" {
 }
 
 provider "registry.terraform.io/timofurrer/desec" {
-  version     = "0.6.3"
-  constraints = "0.6.3"
+  version     = "0.6.4"
+  constraints = "0.6.4"
   hashes = [
-    "h1:FVLCEauKfgEJuAT56nAYYJf15kWqhjXmWBnDIplLjqg=",
-    "h1:Ngelw8+HC7PjFpNRtwWbTEfVDdyVvukOOQa0aXhyEXo=",
-    "zh:376e9efaff48545c2e03095b091a0449791dbecc5d0b15d0a7f73431cd8b1890",
-    "zh:3c0e15bf4e0348aeedd6456a831e558bde42f2c17187d21d04ee30daa1867e3e",
-    "zh:41a0dc0f87da1d7ff046b2e0deae7daa58e7e979c671500b0547ca4a121c23a8",
-    "zh:441acebba6b1c71ea708cdc520c821141381063e6443c04d5d1a41f20c70ba84",
-    "zh:4dc30dfa212de1997e3eab317daffebf745e64ff24e68a1d318f9ba61e27bf6c",
-    "zh:6a55c9d0d9c41008c9cf8148376144d50f4e736597465974c25035f18c9360cc",
-    "zh:7873c1d47346fc6b0001d06d24a7e72e18c20f98ef6d17437edec5f2f0d2faf6",
-    "zh:7a3de1d50782c39cef873fb4a5a9c696f21da6b95c71062dd5c1021affe8653c",
+    "h1:4CO8mngcBpPtJdR2T5PI9LMIF8nIGhPxrYWfEAsO0NU=",
+    "h1:cJWsSFTpQ2VsFVBX+b8tV3I6dxbT73OFzCW9MZOeqFc=",
+    "zh:039cbccb4955c985099a03dccfccde30db85cdac332955da9dafc1882817c845",
+    "zh:43b00b9da9b613de0329e16db5d55c391fe61d316653fead0ab6ba4861bdff65",
+    "zh:4842eeecf711bd022564cd16782eafd3d435cb7c3e5131a7fdd31fe7294504fd",
+    "zh:4ce7bc9e8da6be0d5847e46dd64a1b7cb442f52575faa2c80bd6cf7d952d1dae",
+    "zh:6bbb4c2a279549e6f1495afafd100388ca57c83ab946760e1b0a79075b814f97",
     "zh:890df766e9b839623b1f0437355032a3c006226a6c200cd911e15ee1a9014e9f",
-    "zh:a63856bdb480388578fc0ae5591c51929e7b11c7f2391a8d14f70a44d12caf70",
-    "zh:b5132ed044027dc2ca5b8eb370e1343915acc9f6ead24a10f610834a08b24848",
-    "zh:cbaa18b4739d07e67ae6e847177eefa3c0f8d87f64cda7c784d4a5c1dbeb7cbe",
-    "zh:d7a0d6758a307c143ca290780511a9c7a23cde93679b0fd5fd7c8d4e17499e69",
-    "zh:f676a1e777cf1d7fbb043f1eb7dfa55beaad6bc31dac29e6576861f5645dcc8f",
+    "zh:97fab6d8a53cbaaa3477f07d71a47f680f400e0a10223ec76377c6588c59fb4d",
+    "zh:ac801ce69275e626668935254a270927d22a60c52e39b816c10221f2b4f826f5",
+    "zh:bf40e0abb442c68b89db2f093aaa948cde980b93ad2fe785bfa028ba2479e4b9",
+    "zh:dff4e8236156019ffac3bc793f8fead91ec7962116555706fcd6365a6a600b86",
+    "zh:e5ee379d2276be3dc4c7b9aa8d7eaef72f2c3031aa94c4b608089e3b554a07cf",
+    "zh:eb74006916a5282b73bfdaba8b9d498ca17a8f9c87bded0151434e5b05cafde3",
+    "zh:f12042956ca8159e8718a541622247dfc6f63c38165460295429fe9b71560a35",
+    "zh:f45ea1d925578a9b6e0eee5032083eb7b23190eaf160f6165470be626d2c7cfc",
   ]
 }

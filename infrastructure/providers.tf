@@ -32,7 +32,7 @@ terraform {
     }
     desec = {
       source  = "timofurrer/desec"
-      version = "0.6.3"
+      version = "0.6.4"
     }
   }
 }
